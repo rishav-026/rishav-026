@@ -1,158 +1,68 @@
 <div align="center">
+  <img width="100%" alt="Rishav Kumar | Full-stack development, cloud and applied AI" src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0:0D1117,55:113943,100:0F766E&amp;height=205&amp;text=Rishav%20Kumar&amp;fontColor=F0FDFA&amp;fontSize=58&amp;fontAlignY=42&amp;desc=FULL%20STACK%20%20%2F%20%20CLOUD%20%20%2F%20%20APPLIED%20AI&amp;descSize=18&amp;descAlignY=70&amp;animation=fadeIn" />
 
-<!-- Waving Gradient Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=10B981&height=220&section=header&text=Rishav%20Kumar&fontSize=50&fontAlignY=36&desc=Full-Stack%20%7C%20Cloud%20%7C%20AI%20Engineer%20%7C%202%C3%97%20Hackathon%20Winner&descSize=19&descAlignY=62&fontColor=ffffff" width="100%"/>
+  <p>
+    <a href="https://rishavportfolio.me/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-5EEAD4?style=for-the-badge&amp;logo=vercel&amp;logoColor=0D1117" /></a>
+    <a href="https://github.com/rishav-026/MyPortfolio/blob/main/public/resume.pdf"><img alt="Resume PDF" src="https://img.shields.io/badge/Resume_PDF-163C42?style=for-the-badge" /></a>
+    <a href="https://www.linkedin.com/in/rishavkumar12/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-163C42?style=for-the-badge" /></a>
+    <a href="https://leetcode.com/u/rishav1kr/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-163C42?style=for-the-badge&amp;logo=leetcode&amp;logoColor=5EEAD4" /></a>
+    <a href="mailto:rishavkumar7034@gmail.com"><img alt="Email Rishav" src="https://img.shields.io/badge/Email-163C42?style=for-the-badge&amp;logo=gmail&amp;logoColor=5EEAD4" /></a>
+  </p>
+</div>
 
-<br/>
+I'm **Rishav**, an Information Science & Engineering student in Bengaluru. I build tools that let developers follow a deployment, trace an incident through logs, or check which passages an AI used to answer a question.
 
-<!-- Animated Typing Subtitle -->
-<a href="https://github.com/rishav-026">
-  <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=22&duration=3000&pause=1000&color=10B981&center=true&vCenter=true&width=700&height=50&lines=Full-Stack+%26+Cloud+Software+Engineer;2%C3%97+State+Hackathon+Winner+%F0%9F%8F%86;Oracle+Certified+AI+Associate+%F0%9F%93%9C;150%2B+DSA+Problems+Solved+on+LeetCode+%F0%9F%92%BB" alt="Typing Title" />
-</a>
+## Selected projects
 
-<br/><br/>
+### 01  /  [RAGWorks](https://github.com/rishav-026/RagChatBot)  ·  Document Q&A
 
-[![Portfolio](https://img.shields.io/badge/🌐_Live_Interactive_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=10B981)](https://rishavportfolio.me/)
+Upload a PDF or Word document, ask a question, and inspect the passages behind the answer. RAGWorks combines keyword and vector search so it can find both exact terms and related ideas. A cross-encoder then ranks the passages before the model responds.
 
-[![Resume](https://img.shields.io/badge/📄_View_Resume_PDF-EAB308?style=for-the-badge&logo=adobeacrobatreader&logoColor=black)](https://github.com/rishav-026/MyPortfolio/blob/main/public/resume.pdf)
+<img alt="Find relevant passages, rank them, then stream the answer" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=16&amp;duration=2400&amp;pause=1400&amp;color=14B8A6&amp;width=520&amp;height=32&amp;lines=%3E+retrieve+%2F+BM25+%2B+vector+search;%3E+rerank+%2F+CrossEncoder;%3E+stream+%2F+Gemini+with+Groq+fallback" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rishavkumar12/)
-
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rishav-026)
-
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/rishav1kr/)
+`React` `FastAPI` `BGE embeddings` `Redis` `Gemini` `Groq`
 
 ---
 
-### 💡 *"Engineering scalable cloud deployment platforms, AI log triage systems, and blockchain audit architectures."*
+### 02  /  [LogIntelligence](https://github.com/rishav-026/Logintelligence)  ·  Incident investigation
 
-</div>
+Turn raw application logs into an incident timeline with supporting evidence, likely causes, and next steps. I paired LLM analysis with service-specific rules for PostgreSQL, Redis, Kafka, and Kubernetes.
 
-<br/>
-
-## ⚡ Executive Summary
-
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎓 Background & Credentials</h3>
-      <ul>
-        <li><b>Degree:</b> B.E. Information Science & Engineering @ Acharya Institute of Technology, Bengaluru (2023–2027)</li>
-        <li><b>Academic CGPA:</b> <b>8.20 / 10</b></li>
-        <li><b>Certification:</b> <b>Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate</b></li>
-        <li><b>Problem Solving:</b> <b>150+ DSA Problems Solved</b> in Java on LeetCode (<code>@rishav1kr</code>)</li>
-        <li><b>Resume:</b> <a href="https://github.com/rishav-026/MyPortfolio/blob/main/public/resume.pdf"><b>📄 View Resume PDF (In Browser)</b></a></li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🏆 Hackathon Wins & Honors</h3>
-      <ul>
-        <li><b>🥈 2nd Place Winner:</b> <b>Srujana State Hackathon 2025</b> out of 100+ teams for building <i>CivicSim</i></li>
-        <li><b>🏆 Winner:</b> <b>State Hackathon Winner</b> for <i>Sarkaar Sarthi AI Multilingual Welfare Assistant</i></li>
-        <li><b>🌐 Live Portfolio:</b> <a href="https://rishavportfolio.me/"><b>my-portfolio-one-beryl-52.vercel.app</b></a></li>
-        <li><b>🚀 Production Apps:</b> 8+ scalable full-stack, cloud & AI systems</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-## 🚀 Featured Software Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>⚡ 1. Vercel Clone</h3>
-      <p><b>Automated Full-Stack Cloud Deployment Platform</b></p>
-      <p>Clones Git repos, executes isolated Docker container builds, streams deployment logs, and deploys static assets to AWS S3 with custom wildcard subdomains.</p>
-      <p><code>React</code> • <code>Node.js</code> • <code>Docker</code> • <code>AWS S3</code> • <code>ECS</code></p>
-      <p><a href="https://github.com/rishav-026/Vercel-clone"><b>View Code Repository »</b></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧠 2. LogIntelligence</h3>
-      <p><b>DevOps AI Incident Diagnosis Platform</b></p>
-      <p>Transforms raw log dumps into structured incident reports and deterministic operational playbooks for PostgreSQL, Redis, Kafka, and Kubernetes with zero AI hallucinations.</p>
-      <p><code>FastAPI</code> • <code>Python</code> • <code>LangChain</code> • <code>Llama 3</code> • <code>Next.js</code></p>
-      <p><a href="https://logintelligence-nu.vercel.app/"><b>🚀 Launch Live Application »</b></a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🛡️ 3. InfraLedger</h3>
-      <p><b>Blockchain Infrastructure Transparency Platform</b></p>
-      <p>Permanently records government project milestones and IPFS document hashes on the Polygon blockchain to eliminate public fund misuse.</p>
-      <p><code>React</code> • <code>Polygon</code> • <code>Ethers.js</code> • <code>IPFS</code> • <code>Prisma</code></p>
-      <p><a href="https://infra-ledgar-1.vercel.app/"><b>🚀 Launch Live Application »</b></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🏛️ 4. CivicSim</h3>
-      <p><b>AI Civic Transparency Platform (Srujana 2025 Winner)</b></p>
-      <p>Achieved 90%+ OCR data extraction accuracy analyzing public grant receipts and cross-verifying entries against data.gov.in APIs for corruption detection.</p>
-      <p><code>Python</code> • <code>FastAPI</code> • <code>Tesseract OCR</code> • <code>Gemini AI</code></p>
-      <p><a href="https://github.com/Rishabh-afk-beep/Civic-Sim"><b>View Code Repository »</b></a></p>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-## 💻 Tech Stack & Frameworks
-
-<div align="center">
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-</div>
-
-<br/>
-
-## 📈 Verified Performance & Metrics
-
-<div align="center">
-
-| Metric Category | Value / Status | Verification Badge |
-| :--- | :--- | :--- |
-| **Total Contributions** | 200+ Contributions | ![Contributions](https://img.shields.io/badge/Contributions-200%2B-10B981?style=for-the-badge&logo=github) |
-| **State Hackathon Wins** | 2 Wins (CivicSim & Sarkaar Sarthi) | ![Hackathons](https://img.shields.io/badge/State_Hackathons-2_Wins-F59E0B?style=for-the-badge&logo=trophy) |
-| **LeetCode Solved** | 150+ DSA Problems (Java) | ![LeetCode](https://img.shields.io/badge/LeetCode-150%2B_Solved-FFA116?style=for-the-badge&logo=leetcode) |
-| **Oracle Certification** | OCI 2025 Certified AI Associate | ![Oracle](https://img.shields.io/badge/Oracle_Cert-OCI_AI_2025-C74634?style=for-the-badge&logo=oracle) |
-| **Academic CGPA** | 8.20 / 10 (Acharya Institute) | ![CGPA](https://img.shields.io/badge/Academic_CGPA-8.20_%2F_10-3B82F6?style=for-the-badge&logo=academic) |
-
-</div>
-
-<br/>
+`Next.js` `FastAPI` `LangChain` `Ollama` · [Try the demo ↗](https://logintelligence-nu.vercel.app/)
 
 ---
 
-<br/>
+### 03  /  [Vercel Clone](https://github.com/rishav-026/Vercel-clone)  ·  Cloud deployment
 
-<div align="center">
+Paste a GitHub URL and watch the build logs stream in real time. Each build runs in an isolated Docker container on AWS ECS. A reverse proxy serves the finished site from S3 on its own subdomain.
 
-[![Portfolio](https://img.shields.io/badge/🌐_LIVE_PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=10B981)](https://rishavportfolio.me/)
-&nbsp;&nbsp;
-[![Resume](https://img.shields.io/badge/📄_VIEW_RESUME-EAB308?style=for-the-badge&logo=adobeacrobatreader&logoColor=black)](https://github.com/rishav-026/MyPortfolio/blob/main/public/resume.pdf)
-&nbsp;&nbsp;
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rishavkumar12/)
-&nbsp;&nbsp;
-[![GitHub](https://img.shields.io/badge/GITHUB-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rishav-026)
-&nbsp;&nbsp;
-[![LeetCode](https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/rishav1kr/)
-&nbsp;&nbsp;
-[![Email](https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rishavkumar7034@gmail.com)
+`Node.js` `Docker` `AWS ECS` `S3` `Redis` `Socket.IO`
 
-<br/><br/>
+---
 
-<!-- Footer Wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=10B981&height=120&section=footer" width="100%"/>
+### 04  /  [CivicSim](https://github.com/Rishabh-afk-beep/Civic-Sim)  ·  Public spending
 
-*Designed & Engineered with ❤️ by Rishav Kumar*
+Our team built a tool that extracts details from grant receipts using OCR and compares them with records from data.gov.in. Reviewers can then investigate discrepancies without checking every entry by hand.
 
-</div>
+`Python` `FastAPI` `Tesseract OCR` `Gemini` · **2nd place at Srujana 2025** among 100+ teams
+
+## Toolkit
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,py,js,ts,react,nextjs,nodejs,fastapi,aws,docker,postgres,redis,linux,git&amp;perline=7&amp;theme=dark" />
+  <img width="380" alt="Java, Python, JavaScript, TypeScript, React, Next.js, Node.js, FastAPI, AWS, Docker, PostgreSQL, Redis, Linux and Git" src="https://skillicons.dev/icons?i=java,py,js,ts,react,nextjs,nodejs,fastapi,aws,docker,postgres,redis,linux,git&amp;perline=7&amp;theme=light" />
+</picture>
+
+## Beyond the code
+
+- **Education** · B.E. in Information Science & Engineering, Acharya Institute of Technology, Bengaluru · 2023–2027 · **8.20/10 CGPA**
+- **Hackathons** · Second place for CivicSim at Srujana 2025 and a state hackathon win for Sarkaar Sarthi, a multilingual assistant for finding government schemes.
+- **Certification** · Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate
+- **Problem solving** · [150+ LeetCode problems solved in Java](https://leetcode.com/u/rishav1kr/)
+
+---
+
+<p align="center">
+  Interested in developer tools, cloud infrastructure, or AI search?<br/>
+  <a href="mailto:rishavkumar7034@gmail.com"><strong>rishavkumar7034@gmail.com</strong></a>
+</p>
