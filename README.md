@@ -1,155 +1,79 @@
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0:0D1117,55:113943,100:0F766E&amp;height=205&amp;text=Rishav%20Kumar&amp;fontColor=F0FDFA&amp;fontSize=58&amp;fontAlignY=42&amp;desc=FULL%20STACK%20%20%2F%20%20CLOUD%20%20%2F%20%20APPLIED%20AI&amp;descSize=18&amp;descAlignY=70&amp;animation=fadeIn" alt="Rishav Kumar | Full-stack development, cloud and applied AI | Bengaluru, India" />
-
-  <p>
-    <a href="https://rishavportfolio.me/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-5EEAD4?style=for-the-badge&amp;logo=vercel&amp;logoColor=0D1117" /></a>
-    <a href="https://github.com/rishav-026/MyPortfolio/blob/main/public/resume.pdf"><img alt="Resume PDF" src="https://img.shields.io/badge/Resume_PDF-163C42?style=for-the-badge" /></a>
-    <a href="https://www.linkedin.com/in/rishavkumar12/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-163C42?style=for-the-badge" /></a>
-    <a href="https://leetcode.com/u/rishav1kr/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-163C42?style=for-the-badge&amp;logo=leetcode&amp;logoColor=5EEAD4" /></a>
-    <a href="mailto:rishavkumar7034@gmail.com"><img alt="Email Rishav" src="https://img.shields.io/badge/Email-163C42?style=for-the-badge&amp;logo=gmail&amp;logoColor=5EEAD4" /></a>
-  </p>
-</div>
-
 <p align="center">
-  <a href="#projects">Projects</a> &nbsp; / &nbsp;
-  <a href="#toolkit">Toolkit</a> &nbsp; / &nbsp;
-  <a href="#highlights">Highlights</a> &nbsp; / &nbsp;
-  <a href="#activity">Activity</a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img width="100%" alt="Rishav Kumar | Full-stack developer | Cloud &amp; applied AI | Bengaluru, India" src="profile/cards/header-light.svg"></picture>
 </p>
 
-## Hey, I'm Rishav 👋
-
-I'm a final-year **Information Science & Engineering** student at Acharya Institute of Technology, Bengaluru, graduating in **2027**.
-
-I like building tools that show you what's happening behind the scenes. In **RAGWorks**, you can inspect the passages an AI used. In my **deployment platform**, you can watch a container build your site. In **LogIntelligence**, you can trace an incident back to the logs.
-
-> **I'm looking for software engineering internships** where I can work on backend systems, cloud infrastructure, or applied AI. [Get in touch ↗](mailto:rishavkumar7034@gmail.com)
-
-<a id="projects"></a>
-
-## Featured projects
-
-### 01 &nbsp; / &nbsp; [RAGWorks](https://github.com/rishav-026/RagChatBot) · AI SEARCH
-
-<img alt="Find relevant passages, rank them, then stream the answer" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=16&amp;duration=2400&amp;pause=1400&amp;color=14B8A6&amp;width=520&amp;height=32&amp;lines=%3E+retrieve+%2F+BM25+%2B+vector+search;%3E+rerank+%2F+CrossEncoder;%3E+stream+%2F+Gemini+with+Groq+fallback" />
-
-`Find passages` → `Rerank results` → `Stream answer`
-
-**How do I know where an AI answer came from?**
-
-Upload PDFs or Word files and ask a question. RAGWorks shows the passages it used, so you can check the answer against the original text.
-
-BM25 finds exact terms, while vector search finds related ideas. A cross-encoder ranks both sets of results. The interface streams the answer with citations and can switch from Gemini to Groq if needed.
-
-<sub>React · FastAPI · Redis · Gemini · Groq</sub>
-
-[**Explore RAGWorks ↗**](https://github.com/rishav-026/RagChatBot)
-
-<br/>
-
-### 02 &nbsp; / &nbsp; [LogIntelligence](https://github.com/rishav-026/Logintelligence) · DEVOPS
-
-
-
-`Parse logs` → `Match rules` → `Review evidence`
-
-**Which log entry explains the failure?**
-
-Turn a log dump into an incident timeline with evidence, likely causes, and troubleshooting steps.
-
-The analysis pairs a local language model with rules for PostgreSQL, Redis, Kafka, and Kubernetes. A simulated terminal lets you walk through diagnostic commands.
-
-<sub>Next.js · Python · LangChain · Ollama</sub>
-
-[**Explore LogIntelligence ↗**](https://github.com/rishav-026/Logintelligence) &nbsp; · &nbsp; [Live demo ↗](https://logintelligence-nu.vercel.app/)
-
-<br/>
-
-### 03 &nbsp; / &nbsp; [Vercel Clone](https://github.com/rishav-026/Vercel-clone) · CLOUD
-
-
-
-`Clone repo` → `Build on ECS` → `Serve from S3`
-
-**What happens after you click Deploy?**
-
-Give the platform a GitHub repository URL, follow the build logs in real time, and open the finished site on its own subdomain.
-
-AWS ECS runs each build in a separate Docker container. Redis and Socket.IO carry logs to the browser. A reverse proxy maps each subdomain to the right files in S3.
-
-<sub>Node.js · Docker · AWS · Redis · Socket.IO</sub>
-
-[**Explore Vercel Clone ↗**](https://github.com/rishav-026/Vercel-clone)
-
-<br/>
-
-### 04 &nbsp; / &nbsp; [CivicSim](https://github.com/Rishabh-afk-beep/Civic-Sim) · CIVIC TECH
-
-
-
-`Scan receipt` → `Check records` → `Flag mismatch`
-
-**Can reviewers spot a mismatch without retyping a receipt?**
-
-Our team used OCR to extract figures from public grant receipts and compare them with government records.
-
-We used Tesseract to read receipts and data.gov.in APIs to check the extracted entries. Our team achieved over 90% OCR extraction accuracy and placed second at Srujana 2025.
-
-<sub>Python · FastAPI · Tesseract · Gemini</sub>
-
-[**Explore CivicSim ↗**](https://github.com/Rishabh-afk-beep/Civic-Sim)
-
-<br/>
-
-<a id="toolkit"></a>
-
-## My toolkit
-
-| Area | Technologies |
-| --- | --- |
-| **Languages** | Java, Python, JavaScript, TypeScript |
-| **Frontend** | React, Next.js, Vite, Tailwind CSS |
-| **Backend** | Node.js, Express, FastAPI, Socket.IO |
-| **Cloud & delivery** | AWS ECS, Fargate, ECR, S3, Docker, Linux |
-| **Data** | PostgreSQL, MySQL, MongoDB, Redis, SQLite |
-| **AI & retrieval** | LangChain, Ollama, Gemini, FAISS, BM25, cross-encoders |
-
 <p align="center">
-  <img width="540" src="https://skillicons.dev/icons?i=java,py,js,ts,react,nextjs,tailwind,vite,nodejs,express,fastapi,postgres,mongodb,redis,aws,docker,linux,git&amp;perline=9&amp;theme=dark" alt="Languages, frameworks, databases and cloud tools" />
+<a href="https://rishavportfolio.me/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/quick-1-dark.svg"><img width="23%" alt="Portfolio" src="profile/cards/quick-1-light.svg"></picture></a>
+<a href="https://github.com/rishav-026/MyPortfolio/blob/main/public/resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/quick-2-dark.svg"><img width="23%" alt="Resume" src="profile/cards/quick-2-light.svg"></picture></a>
+<a href="https://leetcode.com/u/rishav1kr/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/quick-3-dark.svg"><img width="23%" alt="LeetCode" src="profile/cards/quick-3-light.svg"></picture></a>
+<a href="mailto:rishavkumar7034@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/quick-4-dark.svg"><img width="23%" alt="Email" src="profile/cards/quick-4-light.svg"></picture></a>
 </p>
 
-<a id="highlights"></a>
-
-## Hackathons & milestones
-
-🥈 **Srujana State Hackathon 2025** &nbsp; · &nbsp; 2nd place among 100+ teams  
-Our team built CivicSim to help reviewers check public spending records.
-
-🏆 **State hackathon winner** &nbsp; · &nbsp; Sarkaar Sarthi  
-We built a multilingual assistant that helps people find government welfare schemes using voice or text.
-
-🎓 **Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate**  
-B.E. in Information Science & Engineering · Acharya Institute of Technology · **8.20/10 CGPA**
-
-☕ **[150+ problems solved on LeetCode](https://leetcode.com/u/rishav1kr/)**  
-I practice in Java, from graph traversal and binary trees to dynamic programming.
-
-<a id="activity"></a>
-
-## GitHub activity
-
-[![Rishav's recent GitHub contributions](https://github-readme-activity-graph.vercel.app/graph?username=rishav-026&bg_color=091322&color=9CDCD6&line=5EEAD4&point=BCA6FF&area=true&area_color=137D77&hide_border=true&hide_title=true&radius=12)](https://github.com/rishav-026?tab=overview)
-
 <p align="center">
-  <a href="https://github.com/rishav-026?tab=repositories">Browse all repositories ↗</a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/highlights-dark.svg"><img width="100%" alt="2nd place | Srujana 2025 | CivicSim | 100+ teams | Winner | State hackathon | Sarkaar Saathi | OCI 2025 | AI Foundations | Certified Associate | 8.20 / 10 | B.E. | ISE | Class of 2027" src="profile/cards/highlights-light.svg"></picture>
 </p>
 
----
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" alt="Making RAGWorks answers easier to verify | Studying network attacks with graph neural networks | Built a live log viewer for Docker builds on AWS | Solved 150+ data structure and algorithm problems in Java | Started my B.E. in Information Science at Acharya" src="profile/cards/about-light.svg"></picture>
+</p>
 
-<div align="center">
-  <h3>Let's build something together.</h3>
-  <p>Working on developer tools, cloud platforms, or AI search? I'd love to hear about it.</p>
-  <a href="mailto:rishavkumar7034@gmail.com"><strong>rishavkumar7034@gmail.com</strong></a>
-  &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/rishavkumar12/">LinkedIn</a>
-  &nbsp; · &nbsp; <a href="https://rishavportfolio.me/">Portfolio</a>
-</div>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img width="100%" alt="Java, Python, JavaScript, TypeScript, React, Next.js, Node.js, FastAPI, Docker, AWS, PostgreSQL, MongoDB, Redis, LangChain, Linux, Git" src="profile/cards/stack-light.svg"></picture>
+</p>
+
+<p align="center">
+<a href="https://github.com/rishav-026/RagChatBot"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/pipeline-dark.svg"><img width="100%" alt="How RAGWorks finds sources | 01 Extract PDF or Word 02 Retrieve BM25 + vectors 03 Rerank Cross-encoder 04 Answer Stream + cite" src="profile/cards/pipeline-light.svg"></picture></a>
+</p>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img width="100%" alt="Selected projects" src="profile/cards/projects-light.svg"></picture>
+</p>
+
+<p align="center">
+<a href="https://github.com/rishav-026/RagChatBot"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/repo-1-dark.svg"><img width="49%" alt="RAGWorks | Inspect the passages behind an answer and switch models if Gemini fails." src="profile/cards/repo-1-light.svg"></picture></a>
+<a href="https://github.com/rishav-026/Logintelligence"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/repo-2-dark.svg"><img width="49%" alt="LogIntelligence | Turn log dumps into incident timelines with evidence and next steps." src="profile/cards/repo-2-light.svg"></picture></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/rishav-026/Vercel-clone"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/repo-3-dark.svg"><img width="49%" alt="Vercel Clone | Build a GitHub repo on AWS, stream its logs and serve it on a subdomain." src="profile/cards/repo-3-light.svg"></picture></a>
+<a href="https://github.com/Rishabh-afk-beep/Civic-Sim"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/repo-4-dark.svg"><img width="49%" alt="CivicSim | Check figures from public grant receipts against data.gov.in records." src="profile/cards/repo-4-light.svg"></picture></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/rishav-026/SARKAAR-SAARTHI"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/repo-5-dark.svg"><img width="49%" alt="Sarkaar Saathi | Find government schemes by voice or text in 10+ Indian languages." src="profile/cards/repo-5-light.svg"></picture></a>
+<a href="https://github.com/rishav-026/Wi-Fi-Connectivity-Tester"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/repo-6-dark.svg"><img width="49%" alt="Wi-Fi Tester | Isolate gateway, DNS and HTTP failures with 28 tests covering the diagnostics." src="profile/cards/repo-6-light.svg"></picture></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/rishav-026/GeoSpatial-API"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/repo-7-dark.svg"><img width="49%" alt="GeoSpatial API | Measure land area and route length from KML files and zipped Shapefiles." src="profile/cards/repo-7-light.svg"></picture></a>
+<a href="https://github.com/rishav-026/Invoice_Processing"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/repo-8-dark.svg"><img width="49%" alt="Invoice OCR | Extract line items and totals from typed or handwritten invoices." src="profile/cards/repo-8-light.svg"></picture></a>
+</p>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" alt="Sample data. commits 384, prs 32, issues 17, stars 68, repos 41, followers 56" src="profile/cards/stats-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" alt="Sample data. Python 36%, TypeScript 26%, JavaScript 18%, Java 12%, CSS 5%, Other 3%" src="profile/cards/languages-light.svg"></picture>
+</p>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" alt="Sample data. 887 contributions, current streak 5 days, longest streak 37 days, Jul 27 - Sep 1" src="profile/cards/streak-light.svg"></picture>
+</p>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/research-dark.svg"><img width="100%" alt="XGAT-IDS Network intrusion detection Can connections between network flows reveal attacks that individual records miss? I compare tree models with graph neural networks on CIC-IDS2017 using time and port relationships. Random Forest  /  XGBoost  /  GCN  /  GAT  /  FlowHGT" src="profile/cards/research-light.svg"></picture>
+</p>
+
+<p align="center">
+<a href="mailto:rishavkumar7034@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/contact-dark.svg"><img width="100%" alt="Contact Rishav Kumar about internships or developer tools" src="profile/cards/contact-light.svg"></picture></a>
+</p>
+
+<p align="center">
+<a href="https://www.instagram.com/i_amm_rishav/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><img width="23%" alt="Instagram" src="profile/cards/link-1-light.svg"></picture></a>
+<a href="https://github.com/rishav-026"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><img width="23%" alt="GitHub" src="profile/cards/link-2-light.svg"></picture></a>
+<a href="https://www.linkedin.com/in/rishavkumar12/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><img width="23%" alt="LinkedIn" src="profile/cards/link-3-light.svg"></picture></a>
+<a href="mailto:rishavkumar7034@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg"><img width="23%" alt="Email" src="profile/cards/link-4-light.svg"></picture></a>
+</p>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img width="100%" alt="git push origin main | Everything up-to-date" src="profile/cards/footer-light.svg"></picture>
+</p>
+

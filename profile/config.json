@@ -1,0 +1,215 @@
+{
+  "username": "rishav-026",
+  "name": "RISHAV",
+  "fullName": "Rishav Kumar",
+  "role": "Full-stack developer | Cloud & applied AI",
+  "location": "Bengaluru, India",
+  "photo": {
+    "file": "avatar.jpg",
+    "left": 39,
+    "top": 0,
+    "size": 285,
+    "maskCorners": true
+  },
+  "about": [
+    [
+      "Making RAGWorks answers easier to verify",
+      "now"
+    ],
+    [
+      "Studying network attacks with graph neural networks",
+      "research"
+    ],
+    [
+      "Built a live log viewer for Docker builds on AWS",
+      "cloud"
+    ],
+    [
+      "Solved 150+ data structure and algorithm problems in Java",
+      "practice"
+    ],
+    [
+      "Started my B.E. in Information Science at Acharya",
+      "2023"
+    ]
+  ],
+  "stack": [
+    "Java",
+    "Python",
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Next.js",
+    "Node.js",
+    "FastAPI",
+    "Docker",
+    "AWS",
+    "PostgreSQL",
+    "MongoDB",
+    "Redis",
+    "LangChain",
+    "Linux",
+    "Git"
+  ],
+  "projects": [
+    [
+      "RAGWorks",
+      "https://github.com/rishav-026/RagChatBot",
+      "Inspect the passages behind an answer and switch models if Gemini fails.",
+      "Python",
+      "BM25",
+      "FastAPI",
+      "Gemini"
+    ],
+    [
+      "LogIntelligence",
+      "https://github.com/rishav-026/Logintelligence",
+      "Turn log dumps into incident timelines with evidence and next steps.",
+      "Python",
+      "Ollama",
+      "Next.js",
+      "LangChain"
+    ],
+    [
+      "Vercel Clone",
+      "https://github.com/rishav-026/Vercel-clone",
+      "Build a GitHub repo on AWS, stream its logs and serve it on a subdomain.",
+      "JavaScript",
+      "ECS",
+      "Docker",
+      "S3"
+    ],
+    [
+      "CivicSim",
+      "https://github.com/Rishabh-afk-beep/Civic-Sim",
+      "Check figures from public grant receipts against data.gov.in records.",
+      "Python",
+      "OCR",
+      "Gemini",
+      "FastAPI"
+    ],
+    [
+      "Sarkaar Saathi",
+      "https://github.com/rishav-026/SARKAAR-SAARTHI",
+      "Find government schemes by voice or text in 10+ Indian languages.",
+      "Python",
+      "RAG",
+      "Voice",
+      "React"
+    ],
+    [
+      "Wi-Fi Tester",
+      "https://github.com/rishav-026/Wi-Fi-Connectivity-Tester",
+      "Isolate gateway, DNS and HTTP failures with 28 tests covering the diagnostics.",
+      "Python",
+      "Streamlit",
+      "pytest"
+    ],
+    [
+      "GeoSpatial API",
+      "https://github.com/rishav-026/GeoSpatial-API",
+      "Measure land area and route length from KML files and zipped Shapefiles.",
+      "Python",
+      "FastAPI",
+      "GeoPandas"
+    ],
+    [
+      "Invoice OCR",
+      "https://github.com/rishav-026/Invoice_Processing",
+      "Extract line items and totals from typed or handwritten invoices.",
+      "Python",
+      "Flask",
+      "Vision",
+      "React"
+    ]
+  ],
+  "links": [
+    [
+      "Instagram",
+      "https://www.instagram.com/i_amm_rishav/"
+    ],
+    [
+      "GitHub",
+      "https://github.com/rishav-026"
+    ],
+    [
+      "LinkedIn",
+      "https://www.linkedin.com/in/rishavkumar12/"
+    ],
+    [
+      "Email",
+      "mailto:rishavkumar7034@gmail.com"
+    ]
+  ],
+  "quickLinks": [
+    [
+      "Portfolio",
+      "https://rishavportfolio.me/"
+    ],
+    [
+      "Resume",
+      "https://github.com/rishav-026/MyPortfolio/blob/main/public/resume.pdf"
+    ],
+    [
+      "LeetCode",
+      "https://leetcode.com/u/rishav1kr/"
+    ],
+    [
+      "Email",
+      "mailto:rishavkumar7034@gmail.com"
+    ]
+  ],
+  "highlights": [
+    [
+      "2nd place",
+      "Srujana 2025",
+      "CivicSim | 100+ teams"
+    ],
+    [
+      "Winner",
+      "State hackathon",
+      "Sarkaar Saathi"
+    ],
+    [
+      "OCI 2025",
+      "AI Foundations",
+      "Certified Associate"
+    ],
+    [
+      "8.20 / 10",
+      "B.E. | ISE",
+      "Class of 2027"
+    ]
+  ],
+  "pipeline": [
+    [
+      "01",
+      "Extract",
+      "PDF or Word"
+    ],
+    [
+      "02",
+      "Retrieve",
+      "BM25 + vectors"
+    ],
+    [
+      "03",
+      "Rerank",
+      "Cross-encoder"
+    ],
+    [
+      "04",
+      "Answer",
+      "Stream + cite"
+    ]
+  ],
+  "research": [
+    "XGAT-IDS",
+    "Network intrusion detection",
+    "Can connections between network flows reveal attacks",
+    "that individual records miss?",
+    "I compare tree models with graph neural networks on",
+    "CIC-IDS2017 using time and port relationships.",
+    "Random Forest  /  XGBoost  /  GCN  /  GAT  /  FlowHGT"
+  ]
+}
