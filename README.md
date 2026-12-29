@@ -1,16 +1,16 @@
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img width="100%" alt="Rishav Kumar | Full-stack developer | Cloud &amp; applied AI | Bengaluru, India" src="profile/cards/header-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img width="100%" alt="Name Rishav Kumar | Role Full-stack developer | Cloud &amp; applied AI | Location Bengaluru, India | Education B.E. ISE | Acharya | 2027 | Focus Cloud deployments &amp; AI search | Languages Java, Python, JavaScript | Frontend React, Tailwind CSS | Backend Node.js, FastAPI, MongoDB | Cloud AWS ECS, S3, Docker | AI RAG, Embeddings, Vector Database, LLM | Portfolio rishavportfolio.me | LinkedIn /in/rishavkumar12 | GitHub @rishav-026 | rishavkumar7034@gmail.com" src="profile/cards/header-light.svg"></picture>
 </p>
 
 <p align="center">
 <a href="https://rishavportfolio.me/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/quick-1-dark.svg"><img width="23%" alt="Portfolio" src="profile/cards/quick-1-light.svg"></picture></a>
-<a href="https://github.com/rishav-026/MyPortfolio/blob/main/public/resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/quick-2-dark.svg"><img width="23%" alt="Resume" src="profile/cards/quick-2-light.svg"></picture></a>
+<a href="profile/Rishav-Kumar-Resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/quick-2-dark.svg"><img width="23%" alt="Resume" src="profile/cards/quick-2-light.svg"></picture></a>
 <a href="https://leetcode.com/u/rishav1kr/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/quick-3-dark.svg"><img width="23%" alt="LeetCode" src="profile/cards/quick-3-light.svg"></picture></a>
 <a href="mailto:rishavkumar7034@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/quick-4-dark.svg"><img width="23%" alt="Email" src="profile/cards/quick-4-light.svg"></picture></a>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/highlights-dark.svg"><img width="100%" alt="2nd place | Srujana 2025 | CivicSim | 100+ teams | Winner | State hackathon | Sarkaar Saathi | OCI 2025 | AI Foundations | Certified Associate | 8.20 / 10 | B.E. | ISE | Class of 2027" src="profile/cards/highlights-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/highlights-dark.svg"><img width="100%" alt="2nd place | Srujana 2025 | 100+ teams | Winner | State hackathon | Sarkar Sarthi | OCI 2025 | AI Foundations | Certified Associate | 8.20 / 10 | B.E. | ISE | Class of 2027" src="profile/cards/highlights-light.svg"></picture>
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img width="100%" alt="Java, Python, JavaScript, TypeScript, React, Next.js, Node.js, FastAPI, Docker, AWS, PostgreSQL, MongoDB, Redis, LangChain, Linux, Git" src="profile/cards/stack-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img width="100%" alt="Java, Python, JavaScript, React, Tailwind CSS, Node.js, FastAPI, MongoDB, Docker, AWS, Linux, Git, RAG, Embeddings, Vector Database, LLM" src="profile/cards/stack-light.svg"></picture>
 </p>
 
 <p align="center">
@@ -30,28 +30,18 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/rishav-026/RagChatBot"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/repo-1-dark.svg"><img width="49%" alt="RAGWorks | Inspect the passages behind an answer and switch models if Gemini fails." src="profile/cards/repo-1-light.svg"></picture></a>
-<a href="https://github.com/rishav-026/Logintelligence"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/repo-2-dark.svg"><img width="49%" alt="LogIntelligence | Turn log dumps into incident timelines with evidence and next steps." src="profile/cards/repo-2-light.svg"></picture></a>
+<a href="https://github.com/rishav-026/Vercel-clone"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/repo-1-dark.svg"><img width="49%" alt="Vercel Clone | Build a GitHub repo on AWS, stream its logs and serve it on a subdomain." src="profile/cards/repo-1-light.svg"></picture></a>
+<a href="https://github.com/rishav-026/Logintelligence"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/repo-2-dark.svg"><img width="49%" alt="Log Intelligence | Turn log dumps into incident timelines with evidence and next steps." src="profile/cards/repo-2-light.svg"></picture></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/rishav-026/Vercel-clone"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/repo-3-dark.svg"><img width="49%" alt="Vercel Clone | Build a GitHub repo on AWS, stream its logs and serve it on a subdomain." src="profile/cards/repo-3-light.svg"></picture></a>
-<a href="https://github.com/Rishabh-afk-beep/Civic-Sim"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/repo-4-dark.svg"><img width="49%" alt="CivicSim | Check figures from public grant receipts against data.gov.in records." src="profile/cards/repo-4-light.svg"></picture></a>
-</p>
-
-<p align="center">
-<a href="https://github.com/rishav-026/SARKAAR-SAARTHI"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/repo-5-dark.svg"><img width="49%" alt="Sarkaar Saathi | Find government schemes by voice or text in 10+ Indian languages." src="profile/cards/repo-5-light.svg"></picture></a>
-<a href="https://github.com/rishav-026/Wi-Fi-Connectivity-Tester"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/repo-6-dark.svg"><img width="49%" alt="Wi-Fi Tester | Isolate gateway, DNS and HTTP failures with 28 tests covering the diagnostics." src="profile/cards/repo-6-light.svg"></picture></a>
-</p>
-
-<p align="center">
-<a href="https://github.com/rishav-026/GeoSpatial-API"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/repo-7-dark.svg"><img width="49%" alt="GeoSpatial API | Measure land area and route length from KML files and zipped Shapefiles." src="profile/cards/repo-7-light.svg"></picture></a>
-<a href="https://github.com/rishav-026/Invoice_Processing"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/repo-8-dark.svg"><img width="49%" alt="Invoice OCR | Extract line items and totals from typed or handwritten invoices." src="profile/cards/repo-8-light.svg"></picture></a>
+<a href="https://github.com/rishav-026/RagChatBot"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/repo-3-dark.svg"><img width="49%" alt="RAGWorks | Inspect the passages behind an answer and switch models if Gemini fails." src="profile/cards/repo-3-light.svg"></picture></a>
+<a href="https://github.com/rishav-026/SARKAAR-SAARTHI"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/repo-4-dark.svg"><img width="49%" alt="Sarkar Sarthi | Find government schemes by voice or text in 10+ Indian languages." src="profile/cards/repo-4-light.svg"></picture></a>
 </p>
 
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" alt="Sample data. commits 384, prs 32, issues 17, stars 68, repos 41, followers 56" src="profile/cards/stats-light.svg"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" alt="Sample data. Python 36%, TypeScript 26%, JavaScript 18%, Java 12%, CSS 5%, Other 3%" src="profile/cards/languages-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" alt="Sample data. Python 36%, JavaScript 18%, Java 12%, CSS 5%, Other 29%" src="profile/cards/languages-light.svg"></picture>
 </p>
 
 <p align="center">
@@ -59,7 +49,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/research-dark.svg"><img width="100%" alt="XGAT-IDS Network intrusion detection Can connections between network flows reveal attacks that individual records miss? I compare tree models with graph neural networks on CIC-IDS2017 using time and port relationships. Random Forest  /  XGBoost  /  GCN  /  GAT  /  FlowHGT" src="profile/cards/research-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/research-dark.svg"><img width="100%" alt="graph neural networks Network intrusion detection Can connections between network flows reveal attacks that individual records miss? I compare tree models with graph neural networks on CIC-IDS2017 using time and port relationships. Random Forest  /  XGBoost  /  GCN  /  GAT  /  FlowHGT" src="profile/cards/research-light.svg"></picture>
 </p>
 
 <p align="center">

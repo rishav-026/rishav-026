@@ -37,39 +37,21 @@
     "Java",
     "Python",
     "JavaScript",
-    "TypeScript",
     "React",
-    "Next.js",
+    "Tailwind CSS",
     "Node.js",
     "FastAPI",
+    "MongoDB",
     "Docker",
     "AWS",
-    "PostgreSQL",
-    "MongoDB",
-    "Redis",
-    "LangChain",
     "Linux",
-    "Git"
+    "Git",
+    "RAG",
+    "Embeddings",
+    "Vector Database",
+    "LLM"
   ],
   "projects": [
-    [
-      "RAGWorks",
-      "https://github.com/rishav-026/RagChatBot",
-      "Inspect the passages behind an answer and switch models if Gemini fails.",
-      "Python",
-      "BM25",
-      "FastAPI",
-      "Gemini"
-    ],
-    [
-      "LogIntelligence",
-      "https://github.com/rishav-026/Logintelligence",
-      "Turn log dumps into incident timelines with evidence and next steps.",
-      "Python",
-      "Ollama",
-      "Next.js",
-      "LangChain"
-    ],
     [
       "Vercel Clone",
       "https://github.com/rishav-026/Vercel-clone",
@@ -80,46 +62,30 @@
       "S3"
     ],
     [
-      "CivicSim",
-      "https://github.com/Rishabh-afk-beep/Civic-Sim",
-      "Check figures from public grant receipts against data.gov.in records.",
+      "Log Intelligence",
+      "https://github.com/rishav-026/Logintelligence",
+      "Turn log dumps into incident timelines with evidence and next steps.",
       "Python",
-      "OCR",
-      "Gemini",
-      "FastAPI"
+      "FastAPI",
+      "Ollama",
+      "LLM"
     ],
     [
-      "Sarkaar Saathi",
+      "RAGWorks",
+      "https://github.com/rishav-026/RagChatBot",
+      "Inspect the passages behind an answer and switch models if Gemini fails.",
+      "Python",
+      "BM25",
+      "FastAPI",
+      "Gemini"
+    ],
+    [
+      "Sarkar Sarthi",
       "https://github.com/rishav-026/SARKAAR-SAARTHI",
       "Find government schemes by voice or text in 10+ Indian languages.",
       "Python",
       "RAG",
       "Voice",
-      "React"
-    ],
-    [
-      "Wi-Fi Tester",
-      "https://github.com/rishav-026/Wi-Fi-Connectivity-Tester",
-      "Isolate gateway, DNS and HTTP failures with 28 tests covering the diagnostics.",
-      "Python",
-      "Streamlit",
-      "pytest"
-    ],
-    [
-      "GeoSpatial API",
-      "https://github.com/rishav-026/GeoSpatial-API",
-      "Measure land area and route length from KML files and zipped Shapefiles.",
-      "Python",
-      "FastAPI",
-      "GeoPandas"
-    ],
-    [
-      "Invoice OCR",
-      "https://github.com/rishav-026/Invoice_Processing",
-      "Extract line items and totals from typed or handwritten invoices.",
-      "Python",
-      "Flask",
-      "Vision",
       "React"
     ]
   ],
@@ -148,7 +114,7 @@
     ],
     [
       "Resume",
-      "https://github.com/rishav-026/MyPortfolio/blob/main/public/resume.pdf"
+      "profile/Rishav-Kumar-Resume.pdf"
     ],
     [
       "LeetCode",
@@ -163,12 +129,12 @@
     [
       "2nd place",
       "Srujana 2025",
-      "CivicSim | 100+ teams"
+      "100+ teams"
     ],
     [
       "Winner",
       "State hackathon",
-      "Sarkaar Saathi"
+      "Sarkar Sarthi"
     ],
     [
       "OCI 2025",
@@ -204,12 +170,38 @@
     ]
   ],
   "research": [
-    "XGAT-IDS",
+    "graph neural networks",
     "Network intrusion detection",
     "Can connections between network flows reveal attacks",
     "that individual records miss?",
     "I compare tree models with graph neural networks on",
     "CIC-IDS2017 using time and port relationships.",
     "Random Forest  /  XGBoost  /  GCN  /  GAT  /  FlowHGT"
-  ]
+  ],
+  "terminal": {
+    "education": "B.E. ISE | Acharya | 2027",
+    "focus": "Cloud deployments & AI search",
+    "stack": [
+      [
+        "Languages",
+        "Java, Python, JavaScript"
+      ],
+      [
+        "Frontend",
+        "React, Tailwind CSS"
+      ],
+      [
+        "Backend",
+        "Node.js, FastAPI, MongoDB"
+      ],
+      [
+        "Cloud",
+        "AWS ECS, S3, Docker"
+      ],
+      [
+        "AI",
+        "RAG, Embeddings, Vector Database, LLM"
+      ]
+    ]
+  }
 }
