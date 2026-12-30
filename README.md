@@ -41,11 +41,11 @@
 
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" alt="commits 187, prs 0, issues 0, stars 1, repos 32, followers 0" src="profile/cards/stats-light.svg"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" alt="Python 35%, JavaScript 33%, CSS 7%, HTML 1%, PowerShell 0%, Other 24%" src="profile/cards/languages-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" alt="Python 35%, JavaScript 34%, CSS 6%, HTML 1%, PowerShell 0%, Other 24%" src="profile/cards/languages-light.svg"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" alt="210 contributions, current streak 1 days, longest streak 16 days, May 17 - Jun 1" src="profile/cards/streak-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" alt="210 contributions, current streak 0 days, longest streak 16 days, May 17 - Jun 1" src="profile/cards/streak-light.svg"></picture>
 </p>
 
 <p align="center">
